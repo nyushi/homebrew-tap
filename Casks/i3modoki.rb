@@ -8,7 +8,7 @@ cask "i3modoki" do
   homepage "https://github.com/nyushi/i3modoki"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "i3modoki.app"
 
