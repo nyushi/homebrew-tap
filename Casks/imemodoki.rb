@@ -8,7 +8,7 @@ cask "imemodoki" do
   homepage "https://github.com/nyushi/imemodoki"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   input_method "Imemodoki.app"
 
