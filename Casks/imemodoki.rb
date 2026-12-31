@@ -12,15 +12,11 @@ cask "imemodoki" do
 
   input_method "Imemodoki.app"
 
-  executable = "#{Dir.home}/Library/Input Methods/Imemodoki.app/Contents/MacOS/Imemodoki"
-  postflight_steps do
-    run executable, args: ["--setup"], must_succeed: false, print_stdout: true, print_stderr: true
-  end
-
   caveats <<~EOS
     This build is ad-hoc signed and not notarized. macOS may block first launch.
-    Select Imemodoki from the input menu. To retry registration and restart the IME:
+    After a direct brew install or upgrade, register and restart the IME:
       "$HOME/Library/Input Methods/Imemodoki.app/Contents/MacOS/Imemodoki" --setup
+    For future updates with setup included, use: brew imemodoki-update
     Finish composing before upgrading. Switch input sources before uninstalling.
     On macOS 26+, hold either Option key for Japanese dictation. In ABC, hold left Option.
     Microphone permission may be requested again after upgrades.

@@ -1,0 +1,14 @@
+#!/bin/bash
+# Run setup as an explicit user command after Homebrew finishes the Cask operation.
+set -euo pipefail
+if (( $# )); then
+  echo "Usage: brew imemodoki-update" >&2
+  exit 2
+fi
+cask=nyushi/tap/imemodoki
+if brew list --cask --versions imemodoki 2>/dev/null | grep -q 'imemodoki '; then
+  brew upgrade --cask "$cask"
+else
+  brew install --cask "$cask"
+fi
+exec "$HOME/Library/Input Methods/Imemodoki.app/Contents/MacOS/Imemodoki" --setup
