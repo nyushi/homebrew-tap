@@ -12,10 +12,9 @@ cask "imemodoki" do
 
   input_method "Imemodoki.app"
 
-  postflight do
-    result = system_command "#{cask.config.input_methoddir}/Imemodoki.app/Contents/MacOS/Imemodoki",
-                            args: ["--setup"], sudo: false, must_succeed: false, print_stdout: true
-    opoo "Run the setup command in the caveats after allowing first launch." unless result.success?
+  executable = "#{Dir.home}/Library/Input Methods/Imemodoki.app/Contents/MacOS/Imemodoki"
+  postflight_steps do
+    run executable, args: ["--setup"], must_succeed: false, print_stdout: true, print_stderr: true
   end
 
   caveats <<~EOS
