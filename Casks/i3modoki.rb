@@ -1,6 +1,6 @@
 cask "i3modoki" do
-  version "1.0.13"
-  sha256 "59f672f2e3891266a05381021d25b295090c51b745ffd2e15263b92ff5a3993c"
+  version "1.0.14"
+  sha256 "a05c8abbeb48709ff9ca5761ef78234b4f7e8800e5df31a3be4fb19fc4642651"
 
   url "https://github.com/nyushi/i3modoki/releases/download/v#{version}/i3modoki-#{version}-macOS-arm64.zip"
   name "i3modoki"

@@ -1,6 +1,6 @@
 cask "keyremappermodoki" do
-  version "1.0.3"
-  sha256 "cdf6b2381ed01783559e50adc19b93be9f070bd280fb358e4119c012301c2c23"
+  version "1.0.4"
+  sha256 "73dc1a5bb8c06423af3371191d92ad6e6e7aa40f8c94e0fc29f91714a51f5c2d"
 
   url "https://github.com/nyushi/keyremappermodoki/releases/download/v#{version}/KeyRemapperModoki-#{version}-macOS-arm64.zip"
   name "KeyRemapperModoki"
