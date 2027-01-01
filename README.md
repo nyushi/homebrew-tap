@@ -12,6 +12,7 @@ macOS 向けの小さなツール「modoki（もどき）シリーズ」を Home
 | [Imemodoki](https://github.com/nyushi/imemodoki) | ライブ変換・個人辞書を備えた日本語 IME。音声入力（macOS 26 以降）やオプションの MCP 連携にも対応 | 15 Sequoia 以降 |
 | [LauncherModoki](https://github.com/nyushi/launchermodoki) | ⌘ Space でアプリを検索・起動するランチャー | 13 Ventura 以降 |
 | [KeyRemapperModoki](https://github.com/nyushi/keyremappermodoki) | Space を Shift、左右の ⌘ の単押しを英数・かなに割り当て | 13 Ventura 以降 |
+| [ScreenCaptureModoki](https://github.com/nyushi/screencapturemodoki) | ⌘⌥⌃A で矩形撮影し、矢印・文字・直線を加えてコピー。スクロール撮影は試験機能 | 14 Sonoma 以降 |
 
 ## インストール
 
@@ -28,6 +29,7 @@ brew install --cask nyushi/tap/i3modoki
 brew install --cask nyushi/tap/imemodoki
 brew install --cask nyushi/tap/launchermodoki
 brew install --cask nyushi/tap/keyremappermodoki
+brew install --cask nyushi/tap/screencapturemodoki
 ```
 
 ### インストール後
@@ -39,6 +41,7 @@ brew install --cask nyushi/tap/keyremappermodoki
   ```
 - **LauncherModoki**：アプリケーションから起動後、⌘ Space で検索できます。Spotlight などと競合する場合は、ショートカットを調整してください。
 - **KeyRemapperModoki**：Karabiner-Elements などの競合するルールを無効にし、起動後にアクセシビリティを許可してください。
+- **ScreenCaptureModoki** はアプリケーションから起動し、カメラメニューで「矩形を撮影」を選びます。システム設定の「プライバシーとセキュリティ」で画面収録を許可し、必要に応じてアプリを再起動してください。スクロール撮影時のみアクセシビリティも必要です。[配布版](Casks/screencapturemodoki.rb) は Apple Development 署名・未公証です。
 
 ## アップデート
 
@@ -49,6 +52,7 @@ brew update
 brew upgrade --cask nyushi/tap/i3modoki
 brew upgrade --cask nyushi/tap/launchermodoki
 brew upgrade --cask nyushi/tap/keyremappermodoki
+brew upgrade --cask nyushi/tap/screencapturemodoki
 ```
 
 i3modoki の配置を引き継ぐ場合は、他のアプリを開いたままメニューの「Show All Windows and Quit」で終了します。
