@@ -1,6 +1,6 @@
 cask "imemodoki" do
-  version "0.3.0"
-  sha256 "df906736c81c081c9226a17f06e1e4fe2305a3a4688589d21d18dcc4d4aaf141"
+  version "0.4.0"
+  sha256 "bdf1c37264f648980d850c206b1832fe6aa6ab1d1f94a97a38c2b80c7be088cf"
 
   url "https://github.com/nyushi/imemodoki/releases/download/v#{version}/Imemodoki-#{version}-macOS-arm64.zip"
   name "Imemodoki"
@@ -18,7 +18,7 @@ cask "imemodoki" do
       "$HOME/Library/Input Methods/Imemodoki.app/Contents/MacOS/Imemodoki" --setup
     For future updates with setup included, use: brew imemodoki-update
     Finish composing before upgrading. Switch input sources before uninstalling.
-    On macOS 26+, hold either Option key for Japanese dictation. In ABC, hold left Option.
+    On macOS 26+, hold either Option key for Japanese dictation, including in ABC.
     Microphone permission may be requested again after upgrades.
     The optional MCP server uses stdio and does not listen on a network port.
   EOS
