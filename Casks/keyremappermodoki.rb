@@ -1,6 +1,6 @@
 cask "keyremappermodoki" do
-  version "1.0.1"
-  sha256 "d82a56730fff29c6b8c9ba23076b1267ef70016baa3cd423191c262fa9c7a61f"
+  version "1.0.2"
+  sha256 "8f8327869b3d27864eb9f3fd2a933490c8911514089f3c68d31fcf910c80e81c"
 
   url "https://github.com/nyushi/keyremappermodoki/releases/download/v#{version}/KeyRemapperModoki-#{version}-macOS-arm64.zip"
   name "KeyRemapperModoki"
@@ -15,6 +15,7 @@ cask "keyremappermodoki" do
   caveats <<~EOS
     This build uses Apple Development signing and is not notarized. macOS may block first launch.
     Disable overlapping Karabiner-Elements rules before starting KeyRemapperModoki.
-    Allow KeyRemapperModoki in System Settings > Privacy & Security > Accessibility.
+    Follow the in-app Accessibility permission guide if access is missing.
+    The guide detects permission changes automatically.
   EOS
 end
