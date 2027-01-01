@@ -1,6 +1,6 @@
 cask "imemodoki" do
-  version "0.4.0"
-  sha256 "bdf1c37264f648980d850c206b1832fe6aa6ab1d1f94a97a38c2b80c7be088cf"
+  version "0.4.1"
+  sha256 "b998d5ae35a255b8842a8cd82253328d0bb84607bfb5a80577946357f18b9c57"
 
   url "https://github.com/nyushi/imemodoki/releases/download/v#{version}/Imemodoki-#{version}-macOS-arm64.zip"
   name "Imemodoki"
@@ -13,7 +13,7 @@ cask "imemodoki" do
   input_method "Imemodoki.app"
 
   caveats <<~EOS
-    This build is ad-hoc signed and not notarized. macOS may block first launch.
+    This build uses Apple Development signing and is not notarized. macOS may block first launch.
     After a direct brew install or upgrade, register and restart the IME:
       "$HOME/Library/Input Methods/Imemodoki.app/Contents/MacOS/Imemodoki" --setup
     For future updates with setup included, use: brew imemodoki-update

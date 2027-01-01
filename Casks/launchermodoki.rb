@@ -1,6 +1,6 @@
 cask "launchermodoki" do
-  version "0.3.0"
-  sha256 "6f9faad8302e6262571d93d355eb4781a973123c6a8b2a4686639bc38dcc7e29"
+  version "0.3.1"
+  sha256 "9527c4cc6a289332c605e43aaf5a35361d6fb13aa453d1d76a6d844adcd65ef4"
 
   url "https://github.com/nyushi/launchermodoki/releases/download/v#{version}/LauncherModoki-#{version}-macOS-arm64.zip"
   name "LauncherModoki"
@@ -13,7 +13,7 @@ cask "launchermodoki" do
   app "LauncherModoki.app"
 
   caveats <<~EOS
-    This build is ad-hoc signed and not notarized. macOS may block first launch.
+    This build uses Apple Development signing and is not notarized. macOS may block first launch.
     Free Command-Space in Spotlight or other apps before using this shortcut.
   EOS
 end

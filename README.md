@@ -4,7 +4,7 @@ macOS 向けの小さなツール「modoki（もどき）シリーズ」を Home
 
 ## modoki シリーズ
 
-すべて Apple Silicon 搭載の Mac 向けです。
+すべて Apple Silicon 搭載の Mac 向けです。画面は短い英語表記と macOS 標準の操作部品を基本とし、システムのライト・ダーク表示に合わせます。
 
 | ツール | 概要 | 対応 macOS |
 | --- | --- | --- |
@@ -13,6 +13,7 @@ macOS 向けの小さなツール「modoki（もどき）シリーズ」を Home
 | [LauncherModoki](https://github.com/nyushi/launchermodoki) | ⌘ Space でアプリを検索・起動するランチャー | 13 Ventura 以降 |
 | [KeyRemapperModoki](https://github.com/nyushi/keyremappermodoki) | Space を Shift、左右の ⌘ の単押しを英数・かなに割り当て | 13 Ventura 以降 |
 | [ScreenCaptureModoki](https://github.com/nyushi/screencapturemodoki) | ⌘⌥⌃A で矩形撮影し、矢印・文字・直線を加えてコピー。スクロール撮影は試験機能 | 14 Sonoma 以降 |
+| [DisplayManagerModoki](https://github.com/nyushi/displaymanagermodoki) | メニューバーからディスプレイのオン・オフ、解像度、明るさを操作 | 13 Ventura 以降 |
 
 ## インストール
 
@@ -30,6 +31,7 @@ brew install --cask nyushi/tap/imemodoki
 brew install --cask nyushi/tap/launchermodoki
 brew install --cask nyushi/tap/keyremappermodoki
 brew install --cask nyushi/tap/screencapturemodoki
+brew install --cask nyushi/tap/displaymanagermodoki
 ```
 
 ### インストール後
@@ -41,15 +43,16 @@ brew install --cask nyushi/tap/screencapturemodoki
   ```
 - **LauncherModoki**：アプリケーションから起動後、⌘ Space で検索できます。Spotlight などと競合する場合は、ショートカットを調整してください。
 - **KeyRemapperModoki**：Karabiner-Elements などの競合するルールを無効にしてから起動します。アクセシビリティが未許可の場合は[共通の案内](#アクセシビリティの許可)に従ってください。 許可後にキー変更を開始できることが確認されると、案内が閉じます。
-- **ScreenCaptureModoki**：アプリケーションから起動し、カメラメニューで「矩形を撮影」を選びます。システム設定の「プライバシーとセキュリティ」で画面収録を許可し、必要に応じてアプリを再起動してください。スクロール撮影時のみアクセシビリティも必要です。[共通の案内](#アクセシビリティの許可)で許可した後、スクロール撮影をもう一度選んでください（自動で撮影を開始することはありません）。 [配布版](Casks/screencapturemodoki.rb) は Apple Development 署名・未公証です。
+- **ScreenCaptureModoki**：アプリケーションから起動し、カメラメニューで「Capture Region…」を選びます。システム設定の「プライバシーとセキュリティ」で画面収録を許可し、必要に応じてアプリを再起動してください。スクロール撮影時のみアクセシビリティも必要です。[共通の案内](#アクセシビリティの許可)で許可した後、「Capture Scrolling Window…」をもう一度選んでください（自動で撮影を開始することはありません）。 [配布版](Casks/screencapturemodoki.rb) は Apple Development 署名・未公証です。
+- **DisplayManagerModoki**：アプリケーションから起動し、メニューバーのディスプレイアイコンを開きます。画面のオン・オフやハードウェアの明るさ調整は macOS と接続機器に依存します。旧版の DisplayManager は終了してから起動してください。
 
 ### アクセシビリティの許可
 
 i3modoki・KeyRemapperModoki・ScreenCaptureModoki は、アクセシビリティの許可が必要な場合に共通の案内ウィンドウを表示します。
 
-1. 案内の「アクセシビリティ設定を開く」を押し、システム設定の「プライバシーとセキュリティ」→「アクセシビリティ」で使用するアプリをオンにします。
-2. 一覧にアプリがない場合は「一覧にない場合は Finder で表示」を押して場所を確認し、システム設定の一覧に追加してください。
-3. 案内には許可状態が表示され、許可を検出すると自動で閉じます。「あとで」を選んだ場合は必要になったときに案内を再度開けます。
+1. 案内の「Open System Settings」を押し、システム設定の「プライバシーとセキュリティ」→「アクセシビリティ」で使用するアプリをオンにします。
+2. 一覧にアプリがない場合は「Show in Finder」を押して場所を確認し、システム設定の一覧に追加してください。
+3. 案内には許可状態が表示され、許可を検出すると自動で閉じます。「Not Now」を選んだ場合は必要になったときに案内を再度開けます。
 
 ScreenCaptureModoki の通常の矩形撮影にはアクセシビリティは不要です。画面収録の許可は別途必要です。
 
@@ -63,6 +66,7 @@ brew upgrade --cask nyushi/tap/i3modoki
 brew upgrade --cask nyushi/tap/launchermodoki
 brew upgrade --cask nyushi/tap/keyremappermodoki
 brew upgrade --cask nyushi/tap/screencapturemodoki
+brew upgrade --cask nyushi/tap/displaymanagermodoki
 ```
 
 i3modoki の配置を引き継ぐ場合は、他のアプリを開いたままメニューの「Show All Windows and Quit」で終了します。
@@ -79,6 +83,6 @@ Homebrew が専用コマンドの信頼確認を求めた場合は、[スクリ�
 
 ## 配布物について
 
-各 Cask は GitHub Releases の ZIP を取得し、SHA-256 で照合します。配布版は Apple Development 署名またはアドホック署名で、Apple の公証を受けていないものがあります。macOS が初回起動を制限する場合があるため、最新の署名状況と注意事項は [Casks](Casks/) および各リポジトリのリリース案内を確認してください。
+各 Cask は GitHub Releases の ZIP を取得し、SHA-256 で照合します。上記6製品の現在の配布版はすべて Apple Development 署名で、Apple の公証は受けていません。macOS が初回起動を制限する場合があるため、最新の署名状況と注意事項は [Casks](Casks/) および各リポジトリのリリース案内を確認してください。
 
 Homebrew に信頼確認を求められたときは、対象の Cask の内容を確認し、信頼できる場合に限って承認してください。
