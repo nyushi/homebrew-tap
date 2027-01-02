@@ -49,6 +49,13 @@ brew install --cask nyushi/tap/nosleepmodoki
 - **DisplayManagerModoki**：アプリケーションから起動し、メニューバーのディスプレイアイコンを開きます。画面のオン・オフやハードウェアの明るさ調整は macOS と接続機器に依存します。旧版の DisplayManager は終了してから起動してください。
 - **NoSleepModoki**：アプリケーションから起動し、メニューバーのカップアイコンを開きます。初期状態はオフです。「For 15 Minutes」「For 1 Hour」「Until Turned Off」で開始し、「Turn Off」で解除します。画面のスリープも防止する場合は、開始前に「Keep Display Awake」を選んでください。
 
+### ログイン時の自動起動
+
+- i3modoki、KeyRemapperModoki、ScreenCaptureModoki、DisplayManagerModoki、NoSleepModoki は各メニューの **Launch at Login**、LauncherModoki は **Open at Login** から macOS 標準のログイン項目を設定できます。
+- Imemodoki は入力ソースとして選択すると macOS が起動します。ABC 選択時からの音声入力など、先に常駐させたい場合は Imemodoki の入力メニューの **Launch at Login** を選べます。Input Methods フォルダからの登録・ログイン時起動は実機未検証です。登録できない場合はログイン後に入力ソースを一度選択してください。
+- 初回は自動登録しません。必要なアプリだけ明示的に登録し、承認が必要な場合はシステム設定の「一般」→「ログイン項目と機能拡張」で許可してください。登録前にアプリを常用する場所へ置いてください。
+- NoSleepModoki はログイン時もスリープ防止を OFF から開始し、ScreenCaptureModoki は自動撮影しません。
+
 ### アクセシビリティの許可
 
 i3modoki・KeyRemapperModoki・ScreenCaptureModoki は、アクセシビリティの許可が必要な場合に共通の案内ウィンドウを表示します。

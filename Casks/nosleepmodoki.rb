@@ -1,6 +1,6 @@
 cask "nosleepmodoki" do
-  version "0.1.1"
-  sha256 "ab382a49caacc0baadd273e638e79b49008284eceb95dd40615dfa545db38ec7"
+  version "0.1.2"
+  sha256 "979c1f832507b9ac123a2fc683acf3e26392247c3151d35a0eee654419cb7f55"
 
   url "https://github.com/nyushi/nosleepmodoki/releases/download/v#{version}/nosleepmodoki-#{version}-macOS-arm64.zip"
   name "NoSleepModoki"
