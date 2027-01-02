@@ -1,6 +1,6 @@
 cask "imemodoki" do
-  version "0.5.0"
-  sha256 "d50b38d2c6d0109def9b4d73406f2596d22bd4266935a48eb304a112c0eba52d"
+  version "0.5.1"
+  sha256 "c5f75bfdc42963c541b846757983afcccddf6d08aa19dd4a31104ff27494bdf6"
 
   url "https://github.com/nyushi/imemodoki/releases/download/v#{version}/Imemodoki-#{version}-macOS-arm64.zip"
   name "Imemodoki"

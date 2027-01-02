@@ -1,6 +1,6 @@
 cask "screencapturemodoki" do
-  version "0.2.6"
-  sha256 "1aafafd71160922ac0c2adac8f4c66faf8bad3896180911168a9720c00ad1098"
+  version "0.2.7"
+  sha256 "b3e0a5e643e9e939973dab63f841d367939917a1518fc9065df04c555f4de90f"
 
   url "https://github.com/nyushi/screencapturemodoki/releases/download/v#{version}/ScreenCaptureModoki-#{version}-macOS-arm64.zip"
   name "ScreenCaptureModoki"
