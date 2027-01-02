@@ -1,6 +1,6 @@
 cask "nosleepmodoki" do
-  version "0.1.4"
-  sha256 "d9dfb7226c2888b8e6b963a37cf6a739f03c72e28d30a79a17b5937cfe7049e1"
+  version "0.1.5"
+  sha256 "52c9930c07df051dbb849fe752e8e0cb6ce893365404029490546929168abf81"
 
   url "https://github.com/nyushi/nosleepmodoki/releases/download/v#{version}/nosleepmodoki-#{version}-macOS-arm64.zip"
   name "NoSleepModoki"
@@ -14,7 +14,8 @@ cask "nosleepmodoki" do
 
   caveats <<~EOS
     This build uses Apple Development signing and is not notarized. macOS may block first launch.
-    Idle system sleep prevention is on by default at app launch; display sleep remains allowed.
+    By default, the app keeps the display awake and suppresses automatic screen savers.
+    Automatic locking may be delayed. Lock manually with Control-Command-Q.
     Use Turn Off to stop the current session, or uncheck Enable on Launch for future launches.
     It does not override lid closure, thermal or battery safeguards, or manual sleep.
   EOS
