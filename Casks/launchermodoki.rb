@@ -1,6 +1,6 @@
 cask "launchermodoki" do
-  version "0.3.2"
-  sha256 "dc70dc6dbdde217aa7ac13faacd078aee716d18e369ed02d8b3f6e8ac2eef06c"
+  version "0.3.3"
+  sha256 "74b7c695ec70951fc01bde7f09b52d7b9998f9f717ba9dca68951a4e2b98a2db"
 
   url "https://github.com/nyushi/launchermodoki/releases/download/v#{version}/LauncherModoki-#{version}-macOS-arm64.zip"
   name "LauncherModoki"

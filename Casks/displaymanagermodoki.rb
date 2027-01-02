@@ -1,6 +1,6 @@
 cask "displaymanagermodoki" do
-  version "0.1.1"
-  sha256 "1afb5c91cfa0031afed5f20df9a9a23c46c4b51e9a438f9c7bc519ff725b5a9b"
+  version "0.1.2"
+  sha256 "6d2c5ba2b51642812a9a24376b5517e46e89311ff4690138c7cd4fe74fcedb2d"
 
   url "https://github.com/nyushi/displaymanagermodoki/releases/download/v#{version}/displaymanagermodoki-#{version}-macOS-arm64.zip"
   name "DisplayManagerModoki"
