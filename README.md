@@ -47,14 +47,14 @@ brew install --cask nyushi/tap/nosleepmodoki
 - **KeyRemapperModoki**：Karabiner-Elements などの競合するルールを無効にしてから起動します。アクセシビリティが未許可の場合は[共通の案内](#アクセシビリティの許可)に従ってください。 許可後にキー変更を開始できることが確認されると、案内が閉じます。
 - **ScreenCaptureModoki**：アプリケーションから起動し、カメラメニューで「Capture Region…」を選びます。システム設定の「プライバシーとセキュリティ」で画面収録を許可し、必要に応じてアプリを再起動してください。スクロール撮影時のみアクセシビリティも必要です。[共通の案内](#アクセシビリティの許可)で許可した後、「Capture Scrolling Window…」をもう一度選んでください（自動で撮影を開始することはありません）。 [配布版](Casks/screencapturemodoki.rb) は Apple Development 署名・未公証です。
 - **DisplayManagerModoki**：アプリケーションから起動し、メニューバーのディスプレイアイコンを開きます。画面のオン・オフやハードウェアの明るさ調整は macOS と接続機器に依存します。旧版の DisplayManager は終了してから起動してください。
-- **NoSleepModoki**：アプリケーションから起動し、メニューバーのカップアイコンを開きます。初期状態はオフです。「For 15 Minutes」「For 1 Hour」「Until Turned Off」で開始し、「Turn Off」で解除します。画面のスリープも防止する場合は、開始前に「Keep Display Awake」を選んでください。
+- **NoSleepModoki**：アプリケーションから起動し、メニューバーのカップアイコンを開きます。起動すると既定でシステムのアイドルスリープ防止が有効になり、画面は通常どおりスリープします。「Turn Off」で現在の防止を解除し、「Enable on Launch」のチェックを外すと次回起動時は OFF になります。解除後は「For 15 Minutes」「For 1 Hour」「Until Turned Off」で開始できます。画面のスリープも防止する場合は、開始前に「Keep Display Awake」を選んでください。
 
 ### ログイン時の自動起動
 
 - i3modoki、KeyRemapperModoki、ScreenCaptureModoki、DisplayManagerModoki、NoSleepModoki は各メニューの **Launch at Login**、LauncherModoki は **Open at Login** から macOS 標準のログイン項目を設定できます。
 - Imemodoki は入力ソースとして選択すると macOS が起動します。ABC 選択時からの音声入力など、先に常駐させたい場合は Imemodoki の入力メニューの **Launch at Login** を選べます。Input Methods フォルダからの登録・ログイン時起動は実機未検証です。登録できない場合はログイン後に入力ソースを一度選択してください。
 - 初回は自動登録しません。必要なアプリだけ明示的に登録し、承認が必要な場合はシステム設定の「一般」→「ログイン項目と機能拡張」で許可してください。登録前にアプリを常用する場所へ置いてください。
-- NoSleepModoki はログイン時もスリープ防止を OFF から開始し、ScreenCaptureModoki は自動撮影しません。
+- NoSleepModoki はログイン起動時も既定でシステムのアイドルスリープ防止を有効にします（「Enable on Launch」で解除可能）。ScreenCaptureModoki は自動撮影しません。
 
 ### アクセシビリティの許可
 
